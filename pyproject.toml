@@ -1,0 +1,50 @@
+[project]
+name = "gestion_cuivre"
+version = "1.0.0"
+description = "Système intégré de gestion d'une usine hydrométallurgique de cuivre"
+dependencies = [
+    "flet==0.28.3",
+    "certifi"
+]
+
+[tool.flet]
+product = "gestion_cuivre"
+company = "CopperFlow"
+copyright = "© 2026 Zoé - Projet généré le 24/06/2026"
+
+[tool.flet.app]
+path = "."
+
+[tool.flet.android]
+split_per_abi = false
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
